@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="208" viewBox="0 0 900 208" role="img" aria-label="Zydus Lifesciences: Predictive Maintenance Platform">
+<defs><linearGradient id="projectzydus" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3fb950"/><stop offset="1" stop-color="#39c5bb"/></linearGradient><clipPath id="projectzydusc"><rect x="0" y="0" width="900" height="208" rx="14"/></clipPath></defs>
+<rect x="0.5" y="0.5" width="899" height="207" rx="14" fill="#161b22" stroke="#30363d"/>
+<g clip-path="url(#projectzydusc)"><rect x="0" y="0" width="6" height="208" fill="url(#projectzydus)"/><circle cx="860" cy="-10" r="120" fill="#3fb950" opacity=".07"/></g>
+<text x="36" y="36" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="11.5" letter-spacing="2" fill="#3fb950">MLOPS  ·  INDUSTRIAL AI</text>
+<text x="36" y="66" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="22" font-weight="800" fill="#e6edf3">Zydus Lifesciences: Predictive Maintenance Platform</text>
+<text x="36" y="96" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="13.5" fill="#c9d1d9">Prevents unplanned downtime that spoils pharma batches and interrupts radiation therapy by forecasting</text>
+<text x="36" y="117" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="13.5" fill="#c9d1d9">failures and remaining useful life across a 20-asset digital-twin fleet.</text>
+<rect x="36.0" y="138" width="245.0" height="26" rx="13" fill="#3fb950" fill-opacity=".14" stroke="#3fb950" stroke-opacity=".55"/>
+<text x="158.5" y="155.5" text-anchor="middle" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="12.5" font-weight="700" fill="#f0f6fc">OPC-UA to Kafka to TimescaleDB</text>
+<rect x="291.0" y="138" width="142.8" height="26" rx="13" fill="#3fb950" fill-opacity=".14" stroke="#3fb950" stroke-opacity=".55"/>
+<text x="362.4" y="155.5" text-anchor="middle" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="12.5" font-weight="700" fill="#f0f6fc">&lt;50 ms inference</text>
+<rect x="443.8" y="138" width="172.0" height="26" rx="13" fill="#3fb950" fill-opacity=".14" stroke="#3fb950" stroke-opacity=".55"/>
+<text x="529.8" y="155.5" text-anchor="middle" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="12.5" font-weight="700" fill="#f0f6fc">21 CFR Part 11 audit</text>
+<rect x="625.8" y="138" width="84.4" height="26" rx="13" fill="#3fb950" fill-opacity=".14" stroke="#3fb950" stroke-opacity=".55"/>
+<text x="668.0" y="155.5" text-anchor="middle" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="12.5" font-weight="700" fill="#f0f6fc">84 tests</text>
+<text x="36" y="188" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="12" fill="#8b949e">Python · FastAPI · Kafka · PyTorch · XGBoost · SHAP · Airflow · Redis · Kubernetes · Grafana · React</text>
+<text x="868" y="188" text-anchor="end" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="12.5" font-weight="600" fill="#58a6ff">View repository →</text>
+</svg>

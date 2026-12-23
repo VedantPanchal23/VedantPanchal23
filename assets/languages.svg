@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="176" viewBox="0 0 900 176" role="img" aria-label="Most used languages">
+<defs><clipPath id="c"><rect x="24" y="54" width="852" height="14" rx="7"/></clipPath></defs>
+<rect x="0.5" y="0.5" width="899" height="175" rx="14" fill="#0d1117" stroke="#30363d"/>
+<text x="24" y="34" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="700" fill="#e6edf3">Most used languages</text>
+<text x="876" y="34" text-anchor="end" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="12" fill="#8b949e">by number of repositories (25 public)</text>
+<g clip-path="url(#c)">
+<rect x="24.00" y="54" width="341.30" height="14" fill="#3572A5"/>
+<rect x="364.80" y="54" width="256.10" height="14" fill="#f1e05a"/>
+<rect x="620.40" y="54" width="128.30" height="14" fill="#b07219"/>
+<rect x="748.20" y="54" width="85.70" height="14" fill="#f34b7d"/>
+<rect x="833.40" y="54" width="43.10" height="14" fill="#00B4AB"/>
+</g>
+<circle cx="30.0" cy="94" r="6" fill="#3572A5"/>
+<text x="44.0" y="98" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="13.5" fill="#e6edf3"><tspan font-weight="600">Python</tspan><tspan fill="#8b949e" dx="8">40.0%</tspan></text>
+<circle cx="314.0" cy="94" r="6" fill="#f1e05a"/>
+<text x="328.0" y="98" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="13.5" fill="#e6edf3"><tspan font-weight="600">JavaScript</tspan><tspan fill="#8b949e" dx="8">30.0%</tspan></text>
+<circle cx="598.0" cy="94" r="6" fill="#b07219"/>
+<text x="612.0" y="98" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="13.5" fill="#e6edf3"><tspan font-weight="600">Java</tspan><tspan fill="#8b949e" dx="8">15.0%</tspan></text>
+<circle cx="30.0" cy="124" r="6" fill="#f34b7d"/>
+<text x="44.0" y="128" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="13.5" fill="#e6edf3"><tspan font-weight="600">C++</tspan><tspan fill="#8b949e" dx="8">10.0%</tspan></text>
+<circle cx="314.0" cy="124" r="6" fill="#00B4AB"/>
+<text x="328.0" y="128" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="13.5" fill="#e6edf3"><tspan font-weight="600">Dart</tspan><tspan fill="#8b949e" dx="8">5.0%</tspan></text>
+</svg>
